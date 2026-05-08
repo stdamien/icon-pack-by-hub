@@ -1,0 +1,27 @@
+text
+Copyright (c) 2025 Pashin Denis
+
+All rights reserved.
+
+--------------------------------------------------------------------
+LICENSE TERMS FOR ICON PACK
+--------------------------------------------------------------------
+
+✅ PERMITTED:
+- Use the icons in commercial projects (websites, mobile apps, desktop software)
+- Modify icon colors (monochrome SVGs can be recolored via fill/stroke)
+- Use icons in an unlimited number of projects
+
+❌ FORBIDDEN:
+- Resell or redistribute the icon files as a standalone product
+- Share original SVG files outside your project's context
+- Claim the icons as your own (attribution is appreciated but not required)
+
+--------------------------------------------------------------------
+COMMERCIAL USE ALLOWED | RESALE PROHIBITED
+--------------------------------------------------------------------
+
+The icons are provided "as is", without warranty of any kind.
+
+For questions or custom licensing:
+https://github.com/stdamien
